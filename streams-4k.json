@@ -1,0 +1,16 @@
+{
+  "streams": [
+    {
+      "name": "Tears of Steel 4K (CC BY 3.0)",
+      "title": "4K 2160p VP9 WebM EN · Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm",
+      "latencyMs": 120
+    },
+    {
+      "name": "Tears of Steel 720p",
+      "title": "720p VP9 WebM EN · Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm/Tears_of_Steel_in_4k_-_Official_Blender_Foundation_release.webm.720p.vp9.webm",
+      "latencyMs": 130
+    }
+  ]
+}

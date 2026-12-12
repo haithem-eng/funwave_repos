@@ -1,0 +1,31 @@
+{
+  "name": "Open Cinema Repository",
+  "description": "Creative Commons Blender Open Movies (1080p & 4K WebM)",
+  "manifestVersion": 1,
+  "extensions": [
+    {
+      "id": "org.funwave.opencinema.hd",
+      "name": "Blender Open Cinema HD",
+      "internalName": "BlenderOpenCinemaHD",
+      "version": "1.0.0",
+      "description": "1080p & 720p VP9 WebM Creative Commons streams via Wikimedia Commons",
+      "url": "./streams-open-cinema.json",
+      "protocol": "httpjson",
+      "language": "en",
+      "tvTypes": ["Movie", "TvSeries"],
+      "authors": ["Blender Foundation"]
+    },
+    {
+      "id": "org.funwave.opencinema.4k",
+      "name": "Blender 4K Showcase",
+      "internalName": "Blender4KShowcase",
+      "version": "1.0.0",
+      "description": "4K Ultra-HD Creative Commons WebM streams",
+      "url": "./streams-4k.json",
+      "protocol": "httpjson",
+      "language": "en",
+      "tvTypes": ["Movie"],
+      "authors": ["Blender Foundation"]
+    }
+  ]
+}

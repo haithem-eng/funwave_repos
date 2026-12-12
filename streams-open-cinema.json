@@ -1,0 +1,22 @@
+{
+  "streams": [
+    {
+      "name": "Spring (CC BY 4.0)",
+      "title": "1080p VP9 WebM EN · Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm",
+      "latencyMs": 90
+    },
+    {
+      "name": "Spring 720p (Data Saver)",
+      "title": "720p VP9 WebM EN · Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Spring_-_Blender_Open_Movie.webm/Spring_-_Blender_Open_Movie.webm.720p.vp9.webm",
+      "latencyMs": 110
+    },
+    {
+      "name": "WING IT! (CC BY 4.0)",
+      "title": "1080p VP9 WebM EN · Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm",
+      "latencyMs": 100
+    }
+  ]
+}

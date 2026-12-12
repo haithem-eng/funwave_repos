@@ -1,0 +1,19 @@
+{
+  "name": "Open Sci-Fi & Shorts Repository",
+  "description": "Open-licensed short films and sci-fi showcases",
+  "manifestVersion": 1,
+  "extensions": [
+    {
+      "id": "org.funwave.scifi.shorts",
+      "name": "Open Sci-Fi Shorts",
+      "internalName": "OpenSciFiShorts",
+      "version": "1.0.0",
+      "description": "Creative Commons sci-fi films (Charge & Elephants Dream)",
+      "url": "./streams-classics.json",
+      "protocol": "httpjson",
+      "language": "en",
+      "tvTypes": ["Movie", "TvSeries"],
+      "authors": ["Blender Studio"]
+    }
+  ]
+}

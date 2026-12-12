@@ -1,0 +1,16 @@
+{
+  "streams": [
+    {
+      "name": "Charge (CC BY 4.0)",
+      "title": "1080p VP9 WebM EN · Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Charge_-_Blender_Open_Movie-full_movie.webm",
+      "latencyMs": 95
+    },
+    {
+      "name": "Elephants Dream (CC BY 2.5)",
+      "title": "1080p VP9 WebM EN · Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Elephants_Dream_%282006%29.webm",
+      "latencyMs": 140
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "FunWave Pure-JSON MegaRepo",
+  "description": "Select and add the repositories you want inside FunWave.",
+  "manifestVersion": 1,
+  "repositories": [
+    {
+      "name": "Open Cinema Repository",
+      "description": "Creative Commons Blender Open Movies (1080p & 4K WebM)",
+      "url": "./repo-open-cinema.json"
+    },
+    {
+      "name": "Open Sci-Fi & Shorts Repository",
+      "description": "Open-licensed short films and sci-fi showcases",
+      "url": "./repo-classics.json"
+    }
+  ]
+}
