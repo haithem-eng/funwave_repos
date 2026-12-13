@@ -12,6 +12,14 @@
       "name": "Open Sci-Fi & Shorts Repository",
       "description": "Open-licensed short films and sci-fi showcases",
       "url": "./repo-classics.json"
-    }
+    },
+
+  {
+  "name": "3rabi عربي",
+  "description": "مشاهدة الافلام والمسلسلات تجربة خالية من الاعلانات",
+  "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/icon.png",
+  "manifestVersion": 1,
+  "pluginLists": ["https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/builds/plugins.json"]
+}
   ]
 }
